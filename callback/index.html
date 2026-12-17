@@ -1,0 +1,9 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Tesla authorization</title></head><body>
+<h3>Tesla authorization callback</h3>
+<p>Copy the code below and give it to your assistant:</p>
+<pre id="code" style="font-size:1.2em;word-break:break-all"></pre>
+<script>
+var p = new URLSearchParams(location.search);
+document.getElementById('code').textContent = p.get('code') || p.get('error_description') || p.get('error') || '(no code in URL)';
+</script></body></html>
+</head></html>
